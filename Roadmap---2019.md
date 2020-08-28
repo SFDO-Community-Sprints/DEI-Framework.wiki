@@ -14,3 +14,20 @@
 * Investigating if it would be possible to develop a system to use rental laptops for future Sprints should an attendee request one
 * Researching if hosting at least one day of a 2021 Sprint on a weekend would increase diverse registration. How does this impact family time on the weekend vs. balancing work/day care needs during a weekday?
 
+
+## Team Members
+
+### Past Project Team Members
+
+Full Name               | Team Role      | Github Username | Sprint(s)
+------------            | -------------  | ------------- | -------------
+Brittany Daley          | Project Leader | [brittanydaley87](https://github.com/brittanydaley87) |Philadelphia 2019
+Charise Van Liew        | Project Leader | [Charise](https://github.com/charise)                 | Philadelphia 2019
+Michael Camilleri       | Project Leader | [mgcamilleri](https://github.com/mgcamilleri)         | Philadelphia 2019
+Karen Fitton            | Project Leader | [karenfitton](https://github.com/karenfitton)         | Philadelphia 2019
+Emma Bloksberg-Fireovid | Project Leader | [ebloks01](https://github.com/ebloks01)               | Philadelphia 2019
+Karene-Sean Hines       | Contributor    | [KareneHines](https://github.com/KareneHines)         | Philadelphia 2019
+Alexa Adams             | Contributor    | [alexasgotsaas](https://github.com/alexasgotsaas)     | Philadelphia 2019
+Tamika Holman-Ricks     | Contributor    | [Brownsuga417](https://github.com/Brownsuga417)       | Philadelphia 2019
+Sarah Joseph            | Contributor    | TBD                                                   | Philadelphia 2019
+Michael Kolodner        | Contributor    | [mkolodner](https://github.com/mkolodner)             | Philadelphia 2019
