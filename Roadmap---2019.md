@@ -1,5 +1,10 @@
 ## Roadmap - 2019
 
+We want to build a Diversity, Equality, Inclusive framework. There was clearly a lack of diversity in the room.
+
+*   Who: People of color who are historically marginalized and are seeking a sustainable career in the Salesforce ecosystem.
+*   What: To be invited and on boarded (by Salesforce) into a welcoming space to build deep relationships and navigate the Salesforce ecosystem
+
 * We identified our target user then identified potential barriers for that person. We then identified outcomes and possible solutions. We decided that we will first focus on the Atlanta Sprint and based on our successes there build out a larger framework for other sprints and Salesforce events.
 * We created a V2MOM (Vision, Values, Methods, Obstacles and Measures) here https://salesforce.quip.com/i/RFfARABPOnG/dei-sprint-project or here https://docs.google.com/document/d/178h7Iua-MCbgxUCh5s2qCYQjCpOESWhMmXY3O7VhEt0/edit?pli=1
 * SFDO Sprint Team (Cori/Jace/Judi) has partnered with Mary Scotton, VP, Trailblazer Equality at Salesforce to act as a consultant for Community Sprint DEI efforts. Mary will be attending the Atlanta Sprint, and will be speaking to her Trailblazer Equality efforts on March 31st.
@@ -31,3 +36,10 @@ Alexa Adams             | Contributor    | [alexasgotsaas](https://github.com/al
 Tamika Holman-Ricks     | Contributor    | [Brownsuga417](https://github.com/Brownsuga417)       | Philadelphia 2019
 Sarah Joseph            | Contributor    | TBD                                                   | Philadelphia 2019
 Michael Kolodner        | Contributor    | [mkolodner](https://github.com/mkolodner)             | Philadelphia 2019
+
+
+
+### Project Resources 
+
+old notes are here:
+[https://docs.google.com/document/d/1TwnFMaUVTfGXP60bNyosoBaQcyxPuv0qD5iB2F7wgeY/edit](https://docs.google.com/document/d/1TwnFMaUVTfGXP60bNyosoBaQcyxPuv0qD5iB2F7wgeY/edit)
