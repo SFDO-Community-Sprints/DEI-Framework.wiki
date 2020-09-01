@@ -1,4 +1,5 @@
 # V2MOM- Impactful DEI framework for open source Community Sprints 
+_created after the Philadelphia Sprint in fall/winter 2019_
 
 
 ## Vision
