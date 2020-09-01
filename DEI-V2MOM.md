@@ -30,16 +30,16 @@ We will achieve this by identifying and dismantling structural barriers that hav
 Impactful DEI change requires SF to commit itself to leverage its decision making power and privilege to direct resources to solutions outlined by impacted communities and be willing to be held accountable to its DEI commitments.
 
 * Measure: Equity Allies within Salesforce leverage their proximity and influence to actualize 80% of the solutions outlined by impacted communities
-    * *Obstacle: Overcoming historical lack of SF Institutional Resources  and Support to community-driven DEI initiatives
+    * Obstacle: Overcoming historical lack of SF Institutional Resources  and Support to community-driven DEI initiatives
 * Measure: Assistance from the SF Equity Team in the planning of the Sprint events and other Salesforce-related events
-    * *Obstacle: Salesforce Employee capacity
+    * Obstacle: Salesforce Employee capacity
 * Measure: Creation of a committee comprised of community members and Salesforce employees to monitor and evaluate DEI progress and proactively address issue areas
-    * *Obstacle: Lack of DEI Events Framework* *
-    * *Obstacle: Identifying committee members with the time and capacity to be apart of DEI committee
+    * Obstacle: Lack of DEI Events Framework
+    * Obstacle: Identifying committee members with the time and capacity to be apart of DEI committee
 * Measure: Holding registration spots for local participants
-    * *Obstacle:** *Sprint and other SF activities selling out before local participants can register
+    * Obstacle: Sprint and other SF activities selling out before local participants can register
 * Measure: Recognize and uplift community identified Equity Allies
-    * *Obstacle:* Lack of will to recognize and uplift Equity Allies
+    * Obstacle: Lack of will to recognize and uplift Equity Allies
 
 ### Method: Minimizing Financial Cost to Participate:(Immediate Term)
 
@@ -51,7 +51,7 @@ One of the biggest barriers preventing historically marginalized Black and other
 * Measure: At least one Sprint per year is partially scheduled on the weekend to allow participants who cannot get time off during the week to attend
 * Measure: Identify and share out 10 -20 low-cost lodging and room share options per Sprint event; provide hotel comps
 * Measure: Ensure participants are aware of the_ draft justification_ (https://powerofus.force.com/s/question/0D580000047gX0h/justifying-sprint-to-your-teambosssupervisor) for attending a sprint that they can use and adapt to justify to their employers to cover the cost of their Sprint participation
-* *Obstacles*: Securing Salesforce Institutional Investment
+  * Obstacles: Securing Salesforce Institutional Investment
 
 ### Method: Inclusive Marketing and Outreach(Immediate Term): 
 
@@ -63,8 +63,8 @@ Representation matters. What we see around us shapes how we see the world and ca
 * Measure: Rewrite FAQ “who should attend” section to be more inclusive of users with less experience
 * Measure: Outreach to the local user group and other local tech and nonprofit organizations
 * Measure: Recruitment of 7 to 10 new POC sprint attendees
-* *Obstacles*: Will require institutional resources from SF communications teams
-* *Obstacles: *Lack of marketing spaces that cater to Black and other Peoples of Color in the Salesforce ecosystem
+  * Obstacles: Will require institutional resources from SF communications teams
+  * Obstacles: Lack of marketing spaces that cater to Black and other Peoples of Color in the Salesforce ecosystem
 
 ### Method: Creating a Welcoming and Safe Space:(Immediate/Short Term)
 
@@ -77,10 +77,10 @@ In order to have a positive experience at a Sprint and other Salesforce events, 
 * Measure: Develop a DEI infused volunteer training program, so volunteers are trained to address some of the self-limiting issues and microaggressions/macroaggressions POC have historically faced in tech-spaces
 * Measure: Recruit (15-20) volunteers per event, with (20%+) who are bi/multilingual, and underrepresented minorities
 * Measure: Ensure 90-100% of volunteers respond to the follow-up survey, so we can better understand how to better serve POC interested in joining the Sprint and ecosystem
-* *Obstacle:* Capacity to redevelop the CCI training program to meet the needs of less experienced users
-* *Obstacle: *Capacity to develop a training program
-* *Obstacle: *The ability to recruit and retain (15-20) volunteers per event, with (20%+) who are bi/multilingual, and underrepresented minorities
-* *Obstacle: *Lack of personnel, time, expertise and funding to develop a DEI infused volunteer training program
+  * Obstacle: Capacity to redevelop the CCI training program to meet the needs of less experienced users
+  * Obstacle: Capacity to develop a training program
+  * Obstacle: The ability to recruit and retain (15-20) volunteers per event, with (20%+) who are bi/multilingual, and underrepresented minorities
+  * Obstacle: Lack of personnel, time, expertise and funding to develop a DEI infused volunteer training program
 
 ### Method: Diversifying and Developing the Workforce of the Salesforce Ecosystem(Short and Long Term)
 
@@ -92,10 +92,10 @@ We are bringing the opportunity of unlimited personal potential POC bring to tec
 * Measure: At least 50% of POC participants completing a survey to identify barriers to participation and identifying next steps to receiving training and/or employment
 * Measure: At least 50% of POC participants at the event answer affirmative to the question, “Do you know how to connect with their local user groups?”
 * Measure: At least 50% of POC participants answer that they know 3-5 different jobs available in the ecosystem
-* *Obstacle*: Ability to fully support POC interested in participating due to our limited resources
-* *Obstacle*: Lack of personnel, time, equipment and funding
-* *Obstacle*: POC who are potential participants facing personal and structural challenges, like Imposter Syndrome that could prevent them from attending
-* *Obstacle*: Changing our mindset from “Tech is only for a certain kind of person,” to “Tech is for everyone!”
+  * Obstacle: Ability to fully support POC interested in participating due to our limited resources
+  * Obstacle: Lack of personnel, time, equipment and funding
+  * Obstacle: POC who are potential participants facing personal and structural challenges, like Imposter Syndrome that could prevent them from attending
+  * Obstacle: Changing our mindset from “Tech is only for a certain kind of person,” to “Tech is for everyone!”
 
 ### Method: Partner with System Integration Partner (SIs)( Long Term)
 
@@ -105,8 +105,8 @@ We seek to establish partnerships with SIs and organizations that can support th
 * Measure: Obtain 3-5 volunteers from each partner organization
 * Measure: Salesforce requests SIs partners to make financial or in kind contributions to identified local organizations
 * Measure: SF makes a match gift to the identified local organizations
-* *Obstacle*: Engaging partners who are passionate about our vision and the population we serve
-* *Obstacle*: Partners have other priorities and could potentially not have the time necessary to dedicate to these events
+  * Obstacle: Engaging partners who are passionate about our vision and the population we serve
+  * Obstacle: Partners have other priorities and could potentially not have the time necessary to dedicate to these events
 
 ### Method: Expand the  Reach of External Organizations seeking to Diversify the Salesforce and Technology Ecosystem (Long Term)
 
@@ -114,9 +114,9 @@ To leverage Salesforce resources and influence to help organizations seeking to 
 
 * Measure: Identify 3 to 5 POC-led organizations that seek to diversify the technology ecosystem to recommend to Salesforce Foundations for proposal invite
 * Measure: Use 3 to 5 Salesforce related events to fundraise for identified organizations
-* Measure: Salesforce proactively identifies DEI tech organizations and facilitates a convening space for these organizations to connect and coordinate efforts, as well as connecting them with Salesforce Partners and potential donors* *
-* *Obstacle: *The commitment of Salesforce to engage external fundraising
-* *Obstacle*: Changing our mindset from a regional to a global organization
+* Measure: Salesforce proactively identifies DEI tech organizations and facilitates a convening space for these organizations to connect and coordinate efforts, as well as connecting them with Salesforce Partners and potential donors
+  * Obstacle: The commitment of Salesforce to engage external fundraising
+  * Obstacle: Changing our mindset from a regional to a global organization
 
 ### Method: Gathering Participant Data
 
