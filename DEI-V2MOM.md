@@ -30,12 +30,12 @@ We will achieve this by identifying and dismantling structural barriers that hav
 Impactful DEI change requires SF to commit itself to leverage its decision making power and privilege to direct resources to solutions outlined by impacted communities and be willing to be held accountable to its DEI commitments.
 
 * Measure: Equity Allies within Salesforce leverage their proximity and influence to actualize 80% of the solutions outlined by impacted communities
-    * *Obstacle: *Overcoming* *historical lack of SF Institutional Resources  and Support to community-driven DEI initiatives
+    * *Obstacle: Overcoming historical lack of SF Institutional Resources  and Support to community-driven DEI initiatives
 * Measure: Assistance from the SF Equity Team in the planning of the Sprint events and other Salesforce-related events
-    * *Obstacle: *Salesforce Employee capacity
+    * *Obstacle: Salesforce Employee capacity
 * Measure: Creation of a committee comprised of community members and Salesforce employees to monitor and evaluate DEI progress and proactively address issue areas
-    * *Obstacle: *Lack of DEI Events Framework* *
-    * *Obstacle: *Identifying committee members with the time and capacity to be apart of DEI committee
+    * *Obstacle: Lack of DEI Events Framework* *
+    * *Obstacle: Identifying committee members with the time and capacity to be apart of DEI committee
 * Measure: Holding registration spots for local participants
     * *Obstacle:** *Sprint and other SF activities selling out before local participants can register
 * Measure: Recognize and uplift community identified Equity Allies
