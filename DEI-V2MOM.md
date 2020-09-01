@@ -1,34 +1,31 @@
-V2MOM- Impactful DEI framework for open source Community Sprints – Atlanta and Beyond
+# V2MOM- Impactful DEI framework for open source Community Sprints 
 
-*Vision*
 
-Vision
+## Vision
 
 We believe that each Sprint and other Salesforce- related events should be planned utilizing a DEI (Diversity - Equity - Inclusion) framework to increase the participation of historically marginalized Black and other People of Color at the Open Source Community Sprints and other Salesforce-related events.
 
 We will achieve this by identifying and dismantling structural barriers that have barred entry of people from these communities who are seeking sustainable careers, interpersonal relationships within the Salesforce ecosystem, and to influence the product development road map.
 
-*Values*
+## Values
 
-Values
+* Commitment to DEI:* Commitment to increasing Diversity, Equity, and Inclusion of historically marginalized Black and other Peoples of Color within the Salesforce Ecosystem.
 
-*Commitment to DEI:* Commitment to increasing Diversity, Equity, and Inclusion of historically marginalized Black and other Peoples of Color within the Salesforce Ecosystem.
+* Accountability:* Taking responsibility for the impact our actions or inactions have on others and taking corrective actions to mitigate whatever negative impact we have caused to others.
 
-*Accountability:* Taking responsibility for the impact our actions or inactions have on others and taking corrective actions to mitigate whatever negative impact we have caused to others.
+* Forgiveness: *Providing the space to grow and learn from our mistakes.
 
-*Forgiveness: *Providing the space to grow and learn from our mistakes.
+* Career-actualization:* Empowering historically marginalized Black and other Peoples of Color with technical and soft skills that enable them to fulfill their personal and professional potential.
 
-*Career-actualization:* Empowering historically marginalized Black and other Peoples of Color with technical and soft skills that enable them to fulfill their personal and professional potential.
+* Positive Relationship Building:* The building of positive and respectful relationships in professional and personal interactions.
 
-*Positive Relationship Building:* The building of positive and respectful relationships in professional and personal interactions.
+* Perseverance:* Welcoming challenges and being prepared to work hard, adapt, grow and change, both personally and professionally. Committing to be open to feedback and supporting each other to persevere.
 
-*Perseverance:* Welcoming challenges and being prepared to work hard, adapt, grow and change, both personally and professionally. Committing to be open to feedback and supporting each other to persevere.
+* Social Justice: *Identifying, analyzing, addressing, and mitigating how systematic power and privilege negatively impact the experiences of Black and other Peoples of Color within the Salesforce Ecosystem.
 
-*Social Justice: *Identifying, analyzing, addressing, and mitigating how systematic power and privilege negatively impact the experiences of Black and other Peoples of Color within the Salesforce Ecosystem.
+## Methods, Measures and Obstacles
 
-*Methods, Measures and Obstacles*
-
-*_Method:_**_ SF Commits_**_ itself as an Equity Ally: (Immediate Term)_*
+### Method: SF Commits itself as an Equity Ally: (Immediate Term)
 
 Impactful DEI change requires SF to commit itself to leverage its decision making power and privilege to direct resources to solutions outlined by impacted communities* *and be willing to be held accountable to its DEI commitments.
 
