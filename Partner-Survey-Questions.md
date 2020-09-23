@@ -4,44 +4,44 @@
 
 
 
-1. I believe that the company I work for values diversity 
-    1. Rating Scale 1-5 
-        1. Sub category ranking 
-2. Age 
-   1. <18, 18 - 24, 25 -34, 35-44, 45-54, 55-64, >65
+* I believe that the company I work for values diversity 
+    * Rating Scale 1-5 
+        * Sub category ranking 
+* Age 
+   * <18, 18 - 24, 25 -34, 35-44, 45-54, 55-64, >65
 
-3. What  country are you located in?
+* What  country are you located in?
    fill in blank text field
 
-4. I own the company that I work at:
+* I own the company that I work at:
      Yes/No
 
-5. I am part of the leadership at my company:
+* I am part of the leadership at my company:
    Yes/No
    
-6. What is your primary role at your company?
-    1. C-Level, Director or Management, Developer (i.e.: Software Engineer, Web Developer, or similar), Consultant (i.e.: Business Analyst, Solution Analyst, Solution Architect, Technical Architect, or similar), Project Leadership (i.e: Project Manager, Delivery Manager, Product Manager, or similar),  Sales and/or Marketing, Alliances, Administrative (HR, Accounting, or similar), Customer Success/Support, Other________
+* What is your primary role at your company?
+    * C-Level, Director or Management, Developer (i.e.: Software Engineer, Web Developer, or similar), Consultant (i.e.: Business Analyst, Solution Analyst, Solution Architect, Technical Architect, or similar), Project Leadership (i.e: Project Manager, Delivery Manager, Product Manager, or similar),  Sales and/or Marketing, Alliances, Administrative (HR, Accounting, or similar), Customer Success/Support, Other________
 
-7. Do you consider yourself a member of the Lesbian, Gay, Bisexual, Transgender, Intersex, and/or Queer (LGBTIQA+) community?
+* Do you consider yourself a member of the Lesbian, Gay, Bisexual, Transgender, Intersex, and/or Queer (LGBTIQA+) community?
      Yes/No/Prefer not to answer
    
-8. I identify my gender as? 
+* I identify my gender as? 
     Female, Male, Non-Binary, Trans Female, Trans Male, Gender Queer/Non-Conforming, Agender, Prefer Not to Answer,  I identify as: ____________
 
-9. I identify as a person with a disability (can we add more verbiage)
+* I identify as a person with a disability (can we add more verbiage)
     1. Yes
         *   _Visible or invisible_
     2. No
     3. Prefer not to answer
 
-10. Military Status - (only be a US and UK question)
+* Military Status - (only be a US and UK question)
     1. Active Duty Wartime or Campaign Badge Verteran (United States of America)
     2. Armed Forces Service Medal Veteran (United States of America)
     3. Disabled Veteran (United States of America)
     4. I decline to provide the requested information (United States of America)
     5. Inactive (United States of America)
 
-11. I have ___ years’ experience of in the Salesforce Ecosystem: 
+* I have ___ years’ experience of in the Salesforce Ecosystem: 
     41. Less than 6 months
     42. 6 months-2 years
     43. 3-5 
@@ -49,7 +49,7 @@
     45. 10-14 years
     46. 15+ years
 
-12. I have ___ years’ experience in the technology industry, including outside the Salesforce Ecosystem.
+* I have ___ years’ experience in the technology industry, including outside the Salesforce Ecosystem.
     47. Less than 6 months
     48. 6 months-2 years
     49. 3-5 
@@ -57,7 +57,7 @@
     51. 10-14 years
     52. 15+ years
 
-13. What is the highest level of education received? 
+* What is the highest level of education received? 
     53. Did not graduate high school
     54. Graduated high school (including GED)
     55. Obtained an Associate Degree, Trade Qualifications, or some College
@@ -78,4 +78,4 @@
 *    If you are able to voluntarily self ID your race/ethnicity, how would you identify? 
     *   Open text
 
-14. What is your organization doing, or planning to do, to promote diversity, inclusion & equity? [open ended]
+* What is your organization doing, or planning to do, to promote diversity, inclusion & equity? [open ended]
