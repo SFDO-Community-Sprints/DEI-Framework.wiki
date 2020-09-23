@@ -33,12 +33,14 @@
         *   _Visible or invisible_
     2. No
     3. Prefer not to answer
+
 10. Military Status - (only be a US and UK question)
-    36. Active Duty Wartime or Campaign Badge Verteran (United States of America)
-    37. Armed Forces Service Medal Veteran (United States of America)
-    38. Disabled Veteran (United States of America)
-    39. I decline to provide the requested information (United States of America)
-    40. Inactive (United States of America)
+    1. Active Duty Wartime or Campaign Badge Verteran (United States of America)
+    2. Armed Forces Service Medal Veteran (United States of America)
+    3. Disabled Veteran (United States of America)
+    4. I decline to provide the requested information (United States of America)
+    5. Inactive (United States of America)
+
 11. I have ___ years’ experience of in the Salesforce Ecosystem: 
     41. Less than 6 months
     42. 6 months-2 years
@@ -46,6 +48,7 @@
     44. 6-9 years
     45. 10-14 years
     46. 15+ years
+
 12. I have ___ years’ experience in the technology industry, including outside the Salesforce Ecosystem.
     47. Less than 6 months
     48. 6 months-2 years
@@ -53,6 +56,7 @@
     50. 6-9 years
     51. 10-14 years
     52. 15+ years
+
 13. What is the highest level of education received? 
     53. Did not graduate high school
     54. Graduated high school (including GED)
@@ -60,6 +64,7 @@
     56. Obtained a Bachelor’s Degree
     57. Obtained an Advanced Degree (Masters, MBA, PHD, etc)
         2. undergraduate degree, graduate, postgraduate
+
 *   Race/Ethnicity: Which category best describes you? (Select all that apply)
     *   White (Eg: German, Irish, English, Italian, Polish, French, etc)
     *   Hispanic, Latinx or Spanish origin (Eg: Mexican or Mexican American, Puerto Rican, Cuban, Salvadoran, Dominican, Colombian, etc)
@@ -69,6 +74,8 @@
     *   Middle Eastern or North African (Eg: Lebanese, Iranian, Egyptian, Syrian, Moroccan, Algerian, etc)
     *   Native Hawaiian,Other Pacific Islander or Torres Strait Islander (Eg: Native Hawaiian, Samoan, Chamorro, Tongan, Fijian, etc)
     *   I identify as another race, ethnicity or origin: ______
+
 *    If you are able to voluntarily self ID your race/ethnicity, how would you identify? 
     *   Open text
+
 14. What is your organization doing, or planning to do, to promote diversity, inclusion & equity? [open ended]
