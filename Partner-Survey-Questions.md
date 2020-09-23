@@ -8,46 +8,26 @@
     1. Rating Scale 1-5 
         1. Sub category ranking 
 2. Age 
-    2. &lt;18
-    3. 18-24
-    4. 25-34
-    5. 35-44
-    6. 45-54
-    7. 55-64
-    8. >65
+   1. <18, 18 - 24, 25 -34, 35-44, 45-54, 55-64, >65
+
 3. What  country are you located in?
-    9. &lt;fill in blank text field>
+   fill in blank text field
+
 4. I own the company that I work at:
-    10. Yes
-    11. No
+     Yes/No
+
 5. I am part of the leadership at my company:
-    12. Yes
-    13. No
+   Yes/No
+   
 6. What is your primary role at your company?
-    14. C-Level
-    15. Director or Management
-    16. Developer (i.e.: Software Engineer, Web Developer, or similar)
-    17. Consultant (i.e.: Business Analyst, Solution Analyst, Solution Architect, Technical Architect, or similar)
-    18. Project Leadership (i.e: Project Manager, Delivery Manager, Product Manager, or similar)
-    19. Sales and/or Marketing
-    20. Alliances
-    21. Administrative (HR, Accounting, or similar)
-    22. Customer Success/Support
-    23. Other________
+    1. C-Level, Director or Management, Developer (i.e.: Software Engineer, Web Developer, or similar), Consultant (i.e.: Business Analyst, Solution Analyst, Solution Architect, Technical Architect, or similar), Project Leadership (i.e: Project Manager, Delivery Manager, Product Manager, or similar),  Sales and/or Marketing, Alliances, Administrative (HR, Accounting, or similar), Customer Success/Support, Other________
+
 7. Do you consider yourself a member of the Lesbian, Gay, Bisexual, Transgender, Intersex, and/or Queer (LGBTIQA+) community?
-    24. Yes
-    25. No
-    26. Prefer not to answer
+     Yes/No/Prefer not to answer
+   
 8. I identify my gender as? 
-    27. Female
-    28. Male
-    29. Non-Binary
-    30. Trans Female
-    31. Trans Male
-    32. Gender Queer/Non-Conforming
-    33. Agender
-    34. Prefer Not to Answer
-    35. I identify as: ____________
+    Female, Male, Non-Binary, Trans Female, Trans Male, Gender Queer/Non-Conforming, Agender, Prefer Not to Answer,  I identify as: ____________
+
 9. I identify as a person with a disability (can we add more verbiage)
     1. Yes
         *   _Visible or invisible_
