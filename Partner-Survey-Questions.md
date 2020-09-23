@@ -35,11 +35,11 @@
     3. Prefer not to answer
 
 * Military Status - (only be a US and UK question)
-    1. Active Duty Wartime or Campaign Badge Verteran (United States of America)
-    2. Armed Forces Service Medal Veteran (United States of America)
-    3. Disabled Veteran (United States of America)
-    4. I decline to provide the requested information (United States of America)
-    5. Inactive (United States of America)
+    * Active Duty Wartime or Campaign Badge Verteran (United States of America)
+    * Armed Forces Service Medal Veteran (United States of America)
+    * Disabled Veteran (United States of America)
+    * I decline to provide the requested information (United States of America)
+    *. Inactive (United States of America)
 
 * I have ___ years’ experience of in the Salesforce Ecosystem: 
     * Less than 6 months
