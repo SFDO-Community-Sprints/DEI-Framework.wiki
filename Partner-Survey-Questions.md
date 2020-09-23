@@ -42,28 +42,28 @@
     5. Inactive (United States of America)
 
 * I have ___ years’ experience of in the Salesforce Ecosystem: 
-    41. Less than 6 months
-    42. 6 months-2 years
-    43. 3-5 
-    44. 6-9 years
-    45. 10-14 years
-    46. 15+ years
+    * Less than 6 months
+    * 6 months-2 years
+    * 3-5 
+    * 6-9 years
+    * 10-14 years
+    * 15+ years
 
 * I have ___ years’ experience in the technology industry, including outside the Salesforce Ecosystem.
-    47. Less than 6 months
-    48. 6 months-2 years
-    49. 3-5 
-    50. 6-9 years
-    51. 10-14 years
-    52. 15+ years
+    * Less than 6 months
+    * 6 months-2 years
+    * 3-5 
+    * 6-9 years
+    * 10-14 years
+    * 15+ years
 
 * What is the highest level of education received? 
-    53. Did not graduate high school
-    54. Graduated high school (including GED)
-    55. Obtained an Associate Degree, Trade Qualifications, or some College
-    56. Obtained a Bachelor’s Degree
-    57. Obtained an Advanced Degree (Masters, MBA, PHD, etc)
-        2. undergraduate degree, graduate, postgraduate
+    * Did not graduate high school
+    * Graduated high school (including GED)
+    * Obtained an Associate Degree, Trade Qualifications, or some College
+    * Obtained a Bachelor’s Degree
+    * Obtained an Advanced Degree (Masters, MBA, PHD, etc)
+        * undergraduate degree, graduate, postgraduate
 
 *   Race/Ethnicity: Which category best describes you? (Select all that apply)
     *   White (Eg: German, Irish, English, Italian, Polish, French, etc)
