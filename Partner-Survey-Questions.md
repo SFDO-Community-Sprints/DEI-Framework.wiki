@@ -11,15 +11,19 @@
 > 45-54
 > 55-64
 > >65
-What  country are you located in?
+
+3. What  country are you located in?
 <fill in blank text field>
-I own the company that I work at:
+
+4. I own the company that I work at:
 Yes
 No
-I am part of the leadership at my company:
+
+5. I am part of the leadership at my company:
 Yes
 No
-What is your primary role at your company?
+
+6. What is your primary role at your company?
 C-Level
 Director or Management
 Developer (i.e.: Software Engineer, Web Developer, or similar)
