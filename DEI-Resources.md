@@ -1,0 +1,1 @@
+Diversity, Equity and Inclusion(DEI) work can be confusing if one doesn’t understand general concepts and context. To help you along in your journey we collated the below resources for you:
