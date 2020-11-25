@@ -3,13 +3,14 @@
 _January_
 
 * Analyze partner survey data
-* Improve volunteer/sprinter onboarding experience
+* Use 2020 sprint survey results to inform improvements at February sprint
+
 
 _February_
 
-* Finalize draft of the full partner survey findings and outline next steps at February 2020 sprint
+* Have an amazing DEI project group at the Febrauary 2021 sprint and survey all sprint participants
+* Finalize draft of the full partner survey findings and outline next steps
 * Publicly distribute findings from partner survey
-* Survey sprint participants
 
 _March_
 
