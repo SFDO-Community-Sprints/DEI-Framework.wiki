@@ -30,3 +30,5 @@ _November_
 _December_
 
 * Standardize process for analyzing survey results and onboarding volunteers to contribute to data analysis and compiling findings via a report
+* Last promotion push asking community members to complete the partner survey (closing Dec 15)
+
