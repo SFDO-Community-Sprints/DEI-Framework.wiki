@@ -16,11 +16,11 @@ _June_
 
 _September_
 
-* Partner survey created
+* [Partner survey](https://docs.google.com/forms/d/e/1FAIpQLSePLrHK5mkZm2JlfnS_gRX_3zzK4iL4Vb85zkkpJ5QKfq-Edg/viewform) created
 
 _October_
 
-* Partner survey published and distributed
+* [Partner survey](https://docs.google.com/forms/d/e/1FAIpQLSePLrHK5mkZm2JlfnS_gRX_3zzK4iL4Vb85zkkpJ5QKfq-Edg/viewform) published and distributed
 * Speaking proposal submitted to Nonprofit Dreamin (Jan '21) to raise awareness of this community project
 
 _November_
