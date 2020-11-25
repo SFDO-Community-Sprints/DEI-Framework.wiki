@@ -26,3 +26,7 @@ _October_
 _November_
 
 * Workshop proposal submitted to NTC21 (Mar '21) to share this community project's journey and lessons learned
+
+_December_
+
+* Standardize process for analyzing survey results and onboarding volunteers to contribute to data analysis and compiling findings via a report
