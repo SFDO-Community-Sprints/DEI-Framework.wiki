@@ -3,7 +3,7 @@
 _January_
 
 * Analyze partner survey data
-* Use 2020 sprint survey results to inform improvements at February sprint
+* Use 2020 sprint survey results to inform improvements to February sprint
 
 
 _February_
