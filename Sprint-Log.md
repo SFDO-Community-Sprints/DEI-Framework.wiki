@@ -1,6 +1,8 @@
 # Activity log for past sprints
 
 ### February 2021 Virtual Sprint
+***Sprint Participants***: Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, John Sim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars  
+
 *What we worked/working on:* 
 
 **DEI Ally Slide:**
@@ -20,8 +22,6 @@
 
 * Data analysis of Sprint Survey 
 * Recommendation document creation
-
-***Sprint Participants***: Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, John Sim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars  
 
 ### Daily Details
 Day 1: Task 1 Survey Data Cleanup
