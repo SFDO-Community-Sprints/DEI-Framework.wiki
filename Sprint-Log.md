@@ -1,33 +1,29 @@
 # Activity log for past sprints
 
-# February 2021 Virtual Sprint
+## February 2021 Virtual Sprint
 
-## Summary
+### Activity Summary
 **Sprint Participants**: Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, John Sim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars  
 
-*What we worked/working on:* 
+_*What we worked/working on:* _
 
 **DEI Ally Slide:**
-
 * Enhancing the 5 Ways to be an Ally Slide
 
 **DEI Participant Survey**: 
-
 * Reviewed past survey as a team and refined what should be included in the survey. 
     * Taking care to look at the questions from a user perspective and data perspective. 
 
 **Data Analysis Preparation: **
-
 * Review, analyze and collate the results from the September 2020 Sprint Survey into a recommendations document for then Open Source Common Community
 
-### ***Where we need help/next steps:***
-
+***Where we need help/next steps:***
 * Data analysis of Sprint Survey 
 * Recommendation document creation
 
-## Details
+### Activity Details
 
-### Day 1 
+**Day 1** 
 
 Task 1 Survey Data Cleanup
 * Data File: (Anonymous) Sept '20-Post Sprint DEI Participant Survey
@@ -67,7 +63,7 @@ Task 1 Survey Data Cleanup
     * Post Survey
         * Connecting with survey takers to follow up on found/analyzed data 
 
-### Day 2 
+**Day 2** 
 
 * DEI Participant Survey Question Review
     * Entire group reviewed the questions for the Sprint wide survey share
