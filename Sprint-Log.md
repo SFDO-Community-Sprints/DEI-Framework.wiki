@@ -24,7 +24,7 @@
 * Recommendation document creation
 
 ### Task Details
-##Day 1: Task 1 Survey Data Cleanup
+## Day 1: Task 1 Survey Data Cleanup
 
 * Data File: (Anonymous) Sept '20-Post Sprint DEI Participant Survey
 * Goal to obtain meaningful statistics from the data
