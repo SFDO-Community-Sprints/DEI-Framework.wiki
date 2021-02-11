@@ -1,4 +1,30 @@
-### [February 2021 Virtual Sprint]
+# Activity log for past sprints
+
+### February 2021 Virtual Sprint
+*What we worked/working on:* 
+
+DEI Ally Slide:
+
+* Enhancing the 5 Ways to be an Ally Slide
+
+DEI Participant Survey: 
+
+* Reviewed past survey as a team and refined what should be included in the survey. 
+    * Taking care to look at the questions from a user perspective and data perspective. 
+
+Data Analysis Preparation: 
+
+* Review, analyze and collate the results from the September 2020 Sprint Survey into a recommendations document for then Open Source Common Community
+
+*Where we need help/next steps:*
+
+* Data analysis of Sprint Survey 
+* Recommendation document creation
+
+
+*Sprint Participants:* Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, John Sim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars  
+
+
 Day 1: Task 1 Survey Data Cleanup
 
 * Data File: (Anonymous) Sept '20-Post Sprint DEI Participant Survey
@@ -52,8 +78,6 @@ Day 2:
     * Survey Knowledge Share with Kristen planned for mini-sprint meetup 
 
 
-
-# Activity log for past sprints
 
 ### [October 23rd Mini-Sprint](https://www.eventbrite.com/e/salesforceorg-diversity-equity-and-inclusion-mini-sprint-october-2020-registration-122580436385)
  
