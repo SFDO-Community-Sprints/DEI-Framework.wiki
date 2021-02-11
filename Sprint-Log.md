@@ -8,11 +8,11 @@
 **DEI Ally Slide:**
 * Enhancing the 5 Ways to be an Ally Slide
 
-**DEI Participant Survey**: 
+**DEI Participant Survey:** 
 * Reviewed past survey as a team and refined what should be included in the survey. 
     * Taking care to look at the questions from a user perspective and data perspective. 
 
-**Data Analysis Preparation: **
+**Data Analysis Preparation:**
 * Review, analyze and collate the results from the September 2020 Sprint Survey into a recommendations document for then Open Source Common Community
 
 ***Where we need help/next steps:***
