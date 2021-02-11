@@ -24,8 +24,10 @@
 * Recommendation document creation
 
 ### Task Details
-## Day 1: Task 1 Survey Data Cleanup
 
+### Day 1 
+
+Task 1 Survey Data Cleanup
 * Data File: (Anonymous) Sept '20-Post Sprint DEI Participant Survey
 * Goal to obtain meaningful statistics from the data
     * Total Attendee Rate: 131
@@ -63,7 +65,7 @@
     * Post Survey
         * Connecting with survey takers to follow up on found/analyzed data 
 
-Day 2: 
+### Day 2 
 
 * DEI Participant Survey Question Review
     * Entire group reviewed the questions for the Sprint wide survey share
