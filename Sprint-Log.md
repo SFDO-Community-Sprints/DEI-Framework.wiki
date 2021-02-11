@@ -18,7 +18,7 @@
 
 * Review, analyze and collate the results from the September 2020 Sprint Survey into a recommendations document for then Open Source Common Community
 
-***Where we need help/next steps:***
+### ***Where we need help/next steps:***
 
 * Data analysis of Sprint Survey 
 * Recommendation document creation
