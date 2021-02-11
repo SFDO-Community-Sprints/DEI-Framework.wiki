@@ -24,4 +24,4 @@ Data Analysis Preparation:
 * 
 
 
-*Sprint Participants:* Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars, John
+*Sprint Participants:* Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars, John Sim
