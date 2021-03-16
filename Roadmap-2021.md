@@ -1,5 +1,7 @@
 # Proposed milestones for 2021
 
+(view meeting schedule here)
+
 _January_
 
 * Analyze partner survey data
