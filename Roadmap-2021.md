@@ -1,6 +1,6 @@
 # Proposed milestones for 2021
 
-(view meeting schedule here)
+(also see [meetings and events schedule](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Meeting-and-Events-Schedule))
 
 _January_
 
