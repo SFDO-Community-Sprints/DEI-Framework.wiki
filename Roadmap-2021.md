@@ -9,7 +9,7 @@ _January_
 
 _February_
 * Strategic planning session #1 to refresh the Vision statement, facilitated by Emma (Feb 3)
-* Have an amazing DEI project group at the Febrauary 2021 sprint and survey all sprint participants
+* Have an amazing DEI project group at the [February 2021 sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-February-Sprint) and survey all sprint participants
 
 _March_
 * Provide DEI workshop at NTC (Nonprofit Technology Conference)
