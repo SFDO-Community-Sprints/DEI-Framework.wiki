@@ -1,7 +1,7 @@
 # [Marketing Plan](https://quip.com/C5RdAWp0E70q/SFDOSprint-DEI-Framework-Committee-Marketing-Plan) (started in May 2021 Mini-Sprint):  
 
 # Wednesday, June 9th:  Onboarding
-* Much discussion on audience for DEI Open Source Onboarding materials
+* Much discussion on purpose and audience for DEI Open Source Onboarding materials
 
 
 _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
