@@ -5,8 +5,8 @@
 * Created ["DIY for DEI - Sprint Edition Handbook"](https://osc-dei-handbook.bit.ai/docs/view/eNvyFImMWx6BmYXf), which will serve an introductory DEI for future sprints.  
 * Next Steps for Future Sprints:  
    * Finish "DIY for DEI - Sprint Edition Handbook"
-2. Meeting with Cori to review Handbook
-3. Complete "Resources" section of bit.ai
+   * Meeting with Cori to review Handbook
+   * Complete "Resources" section of bit.ai
 
 
 
@@ -18,6 +18,11 @@ _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura
 * May have to research other survey platforms, as Google Forms may not suffice
 * Reviewed June 2020 survey data, spoke to Cori about the audience for the report. Experiential survey questions can be subdivided into groups, such as race/gender.  
 * Worked on a report survey template format.  
+
+* Next Steps for Future Sprints:  
+   * Launch new survey questions
+   * Complete survey report template.
+   * Compile survey results for Sept 2020, Feb 2021, June 2020.  
 
 _Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
 
