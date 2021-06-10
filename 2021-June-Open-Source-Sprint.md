@@ -25,3 +25,4 @@ _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura
 
 _Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
 
+# [Sprint Opener Activities](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
