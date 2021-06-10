@@ -15,7 +15,8 @@ _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura
 # Thursday, June 10th:  Surveys
 * Reviewed and edited new survey questions at:  https://docs.google.com/document/d/1rCgOpxNSLxsFxWllf7wAESwT32r6-ZDxls03KmIupPk/edit
 * Reworked some survey questions for before/during/after event
-* May have to research other platforms, as Google Forms may not suffice
+* May have to research other survey platforms, as Google Forms may not suffice
+* Reviewed June 2020 survey data
 
 
 # [Marketing Plan](https://quip.com/C5RdAWp0E70q/SFDOSprint-DEI-Framework-Committee-Marketing-Plan) (started in May 2021 Mini-Sprint)
