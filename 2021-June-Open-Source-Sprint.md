@@ -18,12 +18,12 @@ _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura
 * May have to research other survey platforms, as Google Forms may not suffice
 * Reviewed September 2020 survey data, spoke to Cori about the audience for the report. Experiential survey questions can be subdivided into groups, such as race/gender.  
 * Worked on a report survey template format.  
-* Started comparison between March 2020 and September 2020
+* Started comparison between March 2020 and September 2020 survey data
 
 * Next Steps for Future Sprints:  
    * Launch new survey questions
    * Complete survey report template.
-   * Compile survey results for Sept 2020, Feb 2021, June 2020.  
+   * Compile survey results for Sept 2020, Feb 2021, June 2021.  
 
 
 _Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
