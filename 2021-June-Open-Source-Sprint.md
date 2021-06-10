@@ -4,7 +4,7 @@
 * Much discussion on purpose and audience for DEI Open Source Onboarding materials
 * Created ["DIY for DEI - Sprint Edition Handbook"](https://osc-dei-handbook.bit.ai/docs/view/eNvyFImMWx6BmYXf), which will serve an introductory DEI for future sprints.  
 * Next Steps for Future Sprints:  
-1. Finish "DIY for DEI - Sprint Edition Handbook"
+   * Finish "DIY for DEI - Sprint Edition Handbook"
 2. Meeting with Cori to review Handbook
 3. Complete "Resources" section of bit.ai
 
