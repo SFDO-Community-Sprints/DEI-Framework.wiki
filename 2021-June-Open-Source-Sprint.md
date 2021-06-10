@@ -2,12 +2,15 @@
 
 # Wednesday, June 9th:  Onboarding
 * Much discussion on purpose and audience for DEI Open Source Onboarding materials
+* Created "DIY for DEI - Sprint Edition" handbook, which will serve an introductory DEI for future sprints.  
+
+
 
 
 _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
 
 # Thursday, June 10th:  Surveys
-> * Reviewed and edited new survey questions at:  https://docs.google.com/document/d/1rCgOpxNSLxsFxWllf7wAESwT32r6-ZDxls03KmIupPk/edit
+ * Reviewed and edited new survey questions at:  https://docs.google.com/document/d/1rCgOpxNSLxsFxWllf7wAESwT32r6-ZDxls03KmIupPk/edit
 
 # [Marketing Plan](https://quip.com/C5RdAWp0E70q/SFDOSprint-DEI-Framework-Committee-Marketing-Plan) (started in May 2021 Mini-Sprint)
 
