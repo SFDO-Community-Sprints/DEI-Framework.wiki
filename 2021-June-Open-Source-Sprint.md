@@ -18,11 +18,9 @@ _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura
 * May have to research other survey platforms, as Google Forms may not suffice
 * Reviewed June 2020 survey data
 
+_Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
+
 
 # [Marketing Plan](https://quip.com/C5RdAWp0E70q/SFDOSprint-DEI-Framework-Committee-Marketing-Plan) (started in May 2021 Mini-Sprint)
-
-[Sprint Icebreaker Ideas](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
-
-_Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
 
 # [Sprint Opener Activities](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
