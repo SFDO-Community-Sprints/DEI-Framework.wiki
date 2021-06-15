@@ -1,6 +1,6 @@
 # Activity log for past sprints
 
-## June 2021 Virtual Sprint
+## [June 2021 Virtual Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-June-Open-Source-Sprint)
 
 ## February 2021 Virtual Sprint
 
