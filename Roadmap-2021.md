@@ -20,10 +20,10 @@ _April_
 * Plan mini sprint
 
 _May_
-* Mini sprint Friday May 7th at 12pm ET. [Register here](https://salesforce.zoom.us/meeting/register/tZEpdOisrj4iH9Ed4Q_5SCKnwgStLCF1AAcs)
+* Mini sprint Friday May 7th at 12pm ET. 
 
 _June_
-* [June 2021 Open Source Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-June-Open-Source-Sprint)
+* [June 9th and 10th, 2021 Open Source Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-June-Open-Source-Sprint)
 
 
 
