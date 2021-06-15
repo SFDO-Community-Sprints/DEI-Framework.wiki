@@ -1,5 +1,7 @@
 # Activity log for past sprints
 
+## June 2021 Virtual Sprint
+
 ## February 2021 Virtual Sprint
 
 ### Activity Summary
