@@ -25,7 +25,7 @@ Join the [Power of Us Hub group](https://powerofus.force.com/s/group/0F91E000000
 
 
 
-### September 2020 Sprint
+### [September 2020 Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2020-September-Open-Source-Commons-Sprint)
 
 
 
