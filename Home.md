@@ -10,7 +10,7 @@ Values we strive to uphold during our sprinting:
 * Building relationships and equitable community
 * We are committed to long-term social justice work
 
-For more details about our plan please [read our V2MOM] (https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/DEI-V2MOM) (Vision, Values, Methods, Obstacles, Measurements).
+For more details about our plan please [read our V2MOM](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/DEI-V2MOM) (Vision, Values, Methods, Obstacles, Measurements).
 
 Please see our Roadmap pages for more information:
 [2019 Roadmap](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Roadmap---2019) | [2020 Roadmap](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Roadmap---2020) | [2021 Roadmap](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Roadmap-2021)
