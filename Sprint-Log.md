@@ -10,9 +10,9 @@
 * [September](#septmeber-2020-open-source-commons-virtual-sprint)
 * [July](#july-2020-virtual-mini-sprint)
 
-## October 2021 Open Source Commons Virtual Sprint
+# October 2021 Open Source Commons Virtual Sprint
 
-## June 2021 Open Source Commons Virtual Sprint
+# June 2021 Open Source Commons Virtual Sprint
 
 ### Wednesday, June 9th:  Onboarding
 * Much discussion on purpose and audience for DEI Open Source Onboarding materials
