@@ -16,7 +16,7 @@ _January_
 
 _February_
 * Strategic planning session #1 to refresh the Vision statement, facilitated by Emma (Feb 3)
-* Have an amazing DEI project group at the [February 2021 sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-February-Sprint) and survey all sprint participants
+* Have an amazing DEI project group at the [February 2021 sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Sprint-Log) and survey all sprint participants
 
 _March_
 * Provide DEI workshop at NTC (Nonprofit Technology Conference)
@@ -30,7 +30,7 @@ _May_
 * Mini sprint Friday May 7th at 12pm ET. 
 
 _June_
-* June 9th and 10th, 2021 Open Source Sprint
+* [June 9th and 10th, 2021 Open Source Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Sprint-Log)
 
 
 # 2020 Roadmap
