@@ -1,14 +1,14 @@
 # Activity log for past sprints
 
 ### 2021
-* [October](october-2021-open-source-commons-virtual-sprint)
-* [June](june-2021-open-source-commons-virtual-sprint)
-* [Feburary](february-2021-open-source-commons-virtual-sprint)
+* [October](#october-2021-open-source-commons-virtual-sprint)
+* [June](#june-2021-open-source-commons-virtual-sprint)
+* [Feburary](#february-2021-open-source-commons-virtual-sprint)
 
 ### 2020
-* [October](october-2020-virtual-mini-sprint)
-* [September](septmeber-2020-open-source-commons-virtual-sprint)
-* [July](july-2020-virtual-mini-sprint)
+* [October](#october-2020-virtual-mini-sprint)
+* [September](#septmeber-2020-open-source-commons-virtual-sprint)
+* [July](#july-2020-virtual-mini-sprint)
 
 ## October 2021 Open Source Commons Virtual Sprint
 
