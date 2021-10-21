@@ -1,5 +1,3 @@
-
-
 # Wednesday, June 9th:  Onboarding
 * Much discussion on purpose and audience for DEI Open Source Onboarding materials
 * Created ["DIY for DEI - Sprint Edition Handbook"](https://osc-dei-handbook.bit.ai/docs/view/eNvyFImMWx6BmYXf), which will serve an introductory DEI for future sprints.  
