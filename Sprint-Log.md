@@ -2,7 +2,7 @@
 
 ## [June 2021 Virtual Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-June-Open-Source-Sprint)
 
-## February 2021 Virtual Sprint
+## [February 2021 Virtual Sprint](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/2021-February-Sprint)
 
 ### Activity Summary
 **Sprint Participants**: Akash Mishra, Anandhi Kandasamy, Charise Van Liew, Daniel Gorton, Emma Hutchinson, Grace Kim, John Sim, Karen Fitton, Kristin Medlin, Jackie Medina, Robert Perry, Sarah Pilzer, Sindhuja Ram, Srividya Padmajabhan, Yvonne Byars  
