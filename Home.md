@@ -12,7 +12,9 @@ We believe that:
 
 For more details, please [read our V2MOM](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/DEI-V2MOM) (Vision, Values, Methods, Obstacles, Measurements).
 
-For updates on current work [check out our Sprint Log](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Sprint-Log).
+For updates on current work [check out our Sprint Log](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/Sprint-Log). 
+
+Follow us on Twitter [@OpenSourceDEI](https://twitter.com/OpenSourceDEI) to keep up to date on our progress, mini sprints etc. 
 
 Thank you!
 
