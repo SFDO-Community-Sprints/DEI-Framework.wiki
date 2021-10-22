@@ -11,9 +11,9 @@
 * [July](#july-2020-virtual-mini-sprint)
 
 # October 2021 Open Source Commons Virtual Sprint
-To see the full meeting notes, click [here.](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  
+To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  
 
-### Wednesday, June 9th:  Onboarding
+### Wednesday, October 20th: V2MOM
 * Much discussion on purpose and audience for DEI Open Source Onboarding materials
 * Created ["DIY for DEI - Sprint Edition Handbook"](https://osc-dei-handbook.bit.ai/docs/view/eNvyFImMWx6BmYXf), which will serve an introductory DEI for future sprints.  
 * Next Steps for Future Sprints:  
@@ -23,7 +23,7 @@ To see the full meeting notes, click [here.](https://docs.google.com/document/d/
 
 _Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
 
-### Thursday, June 10th:  Surveys
+### Thursday, October 21st:  Marketing/Onboarding/Videos and Surveys
 * Reviewed and edited [latest draft of survey questions.](ttps://docs.google.com/document/d/1rCgOpxNSLxsFxWllf7wAESwT32r6-ZDxls03KmIupPk/edit).  
 * Reworked some survey questions for before/during/after event
 * May have to research other survey platforms, as Google Forms may not suffice
