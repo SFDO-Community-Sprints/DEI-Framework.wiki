@@ -21,7 +21,8 @@ We collaborated in deep discussions on the following methods as part of our vers
 * Salesforce Commitments as an Equity Ally 
 
 
-_Participants:  (Leaders), Grace Kim/Akash Mishra/Tasha Rucker Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
+_Participants:  Sindhuja Ram/Charise Van Liew(Leaders), Grace Kim, Akash Mishra, Brie Kramer, Sarah Pilzer, Christopher Littlefield, Brooke Petit, Erika Walcott, Eric Steeves, Jessica Milewski_
+
 
 
 ### Thursday, October 21st:  _Marketing/Onboarding/Videos and Surveys_
