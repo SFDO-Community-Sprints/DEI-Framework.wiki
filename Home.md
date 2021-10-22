@@ -18,6 +18,5 @@ Follow us on Twitter [@OpenSourceDEI](https://twitter.com/OpenSourceDEI) to keep
 
 Thank you!
 
-The DEI Team
-
+The DEI Team  
 opensourcedei@gmail.com
