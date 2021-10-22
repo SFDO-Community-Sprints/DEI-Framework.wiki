@@ -41,10 +41,6 @@ _Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra
 _Participants:  Sarah Pilzer (Leader), Charise Van Liew, Grace Kim, Brie Kramer, Sindhuja Ram, Christopher Littlefield, Eric Steeves, Rebecca Tasetano, John Sim, Bo McSwine_
 
 
-![](https://drive.google.com/file/d/1LUZS6go8tlgodjEm9sxu-oBt-yRCo0xh/view?usp=sharing)
-
-
-
 # June 2021 Open Source Commons Virtual Sprint
 
 ### Wednesday, June 9th:  Onboarding
