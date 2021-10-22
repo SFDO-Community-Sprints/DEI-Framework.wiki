@@ -14,14 +14,13 @@
 To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  
 
 ### Wednesday, October 20th: _V2MOM_
-We collaborated in deep discussions on the following methods as part of our version 2.0 V2MOM = identified our priorities on the next 6 -12 months:  
+We collaborated in deep discussions on the following methods as part of our version 2.0 V2MOM. This identified our priorities for the next 6 - 12 months:  
 * Gathering Participant Data
 * Creating Welcoming, Safe and Effective Spaces
 * Inclusive Marketing and Outreach
 * Salesforce Commitments as an Equity Ally 
 
-
-_Participants:  Sindhuja Ram/Charise Van Liew(Leaders), Grace Kim, Akash Mishra, Brie Kramer, Sarah Pilzer, Christopher Littlefield, Brooke Petit, Erika Walcott, Eric Steeves, Jessica Milewski_
+_Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra, Brie Kramer, Sarah Pilzer, Christopher Littlefield, Brooke Petit, Erika Walcott, Eric Steeves, Jessica Milewski_
 
 
 
