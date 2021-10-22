@@ -13,17 +13,18 @@
 # October 2021 Open Source Commons Virtual Sprint
 To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  
 
-### Wednesday, October 20th: V2MOM
-* Much discussion on purpose and audience for DEI Open Source Onboarding materials
-* Created ["DIY for DEI - Sprint Edition Handbook"](https://osc-dei-handbook.bit.ai/docs/view/eNvyFImMWx6BmYXf), which will serve an introductory DEI for future sprints.  
-* Next Steps for Future Sprints:  
-   * Finish "DIY for DEI - Sprint Edition Handbook"
-   * Meeting with Cori to review Handbook
-   * Complete "Resources" section of bit.ai
+### Wednesday, October 20th: _V2MOM_
+We collaborated in deep discussions on the following methods as part of our version 2.0 V2MOM = identified our priorities on the next 6 -12 months:  
+* Gathering Participant Data
+* Creating Welcoming, Safe and Effective Spaces
+* Inclusive Marketing and Outreach
+* Salesforce Commitments as an Equity Ally 
 
-_Participants:  Grace Kim/Akash Mishra/Tasha Rucker (Leaders), Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
 
-### Thursday, October 21st:  Marketing/Onboarding/Videos and Surveys
+_Participants:  (Leaders), Grace Kim/Akash Mishra/Tasha Rucker Yumy Chung, Laura Etzler, Grace Kim, Brie Kramer, Rhys Kuff, Michael Kolodner, Sindhuja Ram_
+
+
+### Thursday, October 21st:  _Marketing/Onboarding/Videos and Surveys_
 * Reviewed and edited [latest draft of survey questions.](ttps://docs.google.com/document/d/1rCgOpxNSLxsFxWllf7wAESwT32r6-ZDxls03KmIupPk/edit).  
 * Reworked some survey questions for before/during/after event
 * May have to research other survey platforms, as Google Forms may not suffice
