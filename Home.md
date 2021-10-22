@@ -19,4 +19,4 @@ Follow us on Twitter [@OpenSourceDEI](https://twitter.com/OpenSourceDEI) to keep
 Thank you!
 
 The DEI Team
-[opensourcedei@gmail.com](mailto: opensourcedei@gmail.com)
+[opensourcedei@gmail.com]
