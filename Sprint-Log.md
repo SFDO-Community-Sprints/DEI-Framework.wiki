@@ -30,7 +30,7 @@ _Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra
 * New team members provided excellent feedback on survey questions
 
 
-### Next Steps for Future Sprints 
+### Next Steps for Future Sprints: 
 * Publishing our survey result reports prior to the next sprint. _(Survey Subproject)_
 * Create and implement a formal marketing strategy to reach a broader audience. _(Marketing Subproject)_
 * Foundation to create the DEI Video Library, including wireframe, video platform research and content creation. _(Onboarding/Marketing Subprojects)_
