@@ -30,9 +30,9 @@ _Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra
 * New team members provided excellent feedback on survey questions
 
 
-* Next Steps for Future Sprints:  
+### Next Steps for Future Sprints 
 * Create and implement a formal marketing strategy to reach a broader audience. 
-* Foundation to create the DEI Video Library. 
+* Foundation to create the DEI Video Library, including wireframe, video platform research and content creation.  
 * Begin to follow-up on restoring a buddy program to sprint events for first time sprinters. 
 * Publishing our survey result reports prior to the next sprint. 
 * Creating a committee with community members and Salesforce to monitor and evaluate DEI progress and proactively address issue areas. 
