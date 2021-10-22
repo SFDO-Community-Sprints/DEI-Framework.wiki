@@ -11,7 +11,7 @@
 * [July](#july-2020-virtual-mini-sprint)
 
 # October 2021 Open Source Commons Virtual Sprint
-To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  
+**_To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing).  _**
 
 ### Wednesday, October 20th: _V2MOM_
 We collaborated in deep discussions on the following methods as part of our version 2.0 [V2MOM](https://trailhead.salesforce.com/en/content/learn/modules/manage_the_sfdc_organizational_alignment_v2mom). This identified our priorities for the next 6 - 12 months:  
