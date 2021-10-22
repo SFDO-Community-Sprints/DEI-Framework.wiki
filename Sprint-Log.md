@@ -26,20 +26,19 @@ _Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra
 
 ### Thursday, October 21st:  _Marketing/Onboarding/Videos and Surveys_
 * Discussed ways to raise awareness about these sprint events
-* Discussion of creating onboarding videos to welcome new DEI members.  
+* Discussion of creating video library for onboarding/marketing to welcome new DEI members. 
 * New team members provided excellent feedback on survey questions
 
 
 ### Next Steps for Future Sprints 
-* Publishing our survey result reports prior to the next sprint. (Survey Subproject)
-* Create and implement a formal marketing strategy to reach a broader audience. (Marketing Subproject)
-* Foundation to create the DEI Video Library, including wireframe, video platform research and content creation. (Onboarding/Marketing Subprojects)
-* Begin to follow-up on restoring a buddy program to sprint events for first time sprinters. 
-* Creating a committee with community members and Salesforce to monitor and evaluate DEI progress and proactively address issue areas. 
+* Publishing our survey result reports prior to the next sprint. _(Survey Subproject)_
+* Create and implement a formal marketing strategy to reach a broader audience. _(Marketing Subproject)_
+* Foundation to create the DEI Video Library, including wireframe, video platform research and content creation. _(Onboarding/Marketing Subprojects)_
+* Begin to follow-up on restoring a buddy program to sprint events for first time sprinters. _(Onboarding Subproject)_
+* Creating a committee with community members and Salesforce to monitor and evaluate DEI progress and proactively address issue areas. _(Capacity Building Subproject)_
 * [Sprint Opener Activities](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
 
-_Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
-
+_Participants:  Sarah Pilzer (Leader), Charise Van Liew, Grace Kim, Brie Kramer, Sindhuja Ram, Christopher Littlefield, Eric Steeves, Rebecca Tasetano, John Sim, Bo McSwine_
 
 
 # June 2021 Open Source Commons Virtual Sprint
