@@ -31,19 +31,16 @@ _Participants:  Sindhuja Ram/Charise Van Liew (Leaders), Grace Kim, Akash Mishra
 
 
 ### Next Steps for Future Sprints 
-* Create and implement a formal marketing strategy to reach a broader audience. 
-* Foundation to create the DEI Video Library, including wireframe, video platform research and content creation.  
+* Publishing our survey result reports prior to the next sprint. (Survey Subproject)
+* Create and implement a formal marketing strategy to reach a broader audience. (Marketing Subproject)
+* Foundation to create the DEI Video Library, including wireframe, video platform research and content creation. (Onboarding/Marketing Subprojects)
 * Begin to follow-up on restoring a buddy program to sprint events for first time sprinters. 
-* Publishing our survey result reports prior to the next sprint. 
 * Creating a committee with community members and Salesforce to monitor and evaluate DEI progress and proactively address issue areas. 
-* Ensure all sprinters know how to report a concern at future sprints. 
-* Support Salesforce in requiring sprint leaders to attend training on how to facilitate inclusive discussions; sprinters can attend as an optional training. 
+* [Sprint Opener Activities](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
 
 _Participants:  Sarah Pilzer (Leader), Laura Etzler, Makeda Keegan, Grace Kim, Brie Kramer, Michael Kolodner, Akash Mishra, Sindhuja Ram_
 
-### [Marketing Plan](https://quip.com/C5RdAWp0E70q/SFDOSprint-DEI-Framework-Committee-Marketing-Plan) (started in May 2021 Mini-Sprint)
 
-### [Sprint Opener Activities](https://quip.com/Lh6aAmqMKP3P/DEI-Activities-Suggestions-for-the-SFDOSprint-Events)
 
 # June 2021 Open Source Commons Virtual Sprint
 
