@@ -11,6 +11,7 @@
 * [July](#july-2020-virtual-mini-sprint)
 
 # October 2021 Open Source Commons Virtual Sprint
+#### [Show and Tell Preview Video](https://drive.google.com/file/d/14N4Fibe1v8zOPxHw2JQLx1njyEOZ8SW7/view)
 #### To see the full meeting notes, click [here](https://docs.google.com/document/d/1bpgH5k4y8yK8OrqnvNCnJCvVccuXHeWxL1wIrZJHsTk/edit?usp=sharing). High level overview of the sprint is listed below:  
 
 ### Wednesday, October 20th: _V2MOM_
