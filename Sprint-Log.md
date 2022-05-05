@@ -2,7 +2,7 @@
 
 ### 2022
 * [May](#may-2022-open-source-commons-virtual-sprint)
-* [March]
+* [March](#march-2022-virtual-mini-sprint)
 
 ### 2021
 * [October](#october-2021-open-source-commons-virtual-sprint)
@@ -16,6 +16,8 @@
 
 # May 2022 Open Source Commons Virtual Sprint
 #### [Marketing Subgroup Working Group Notes] (https://docs.google.com/document/d/1by9snEICHOsyL9E1c_6WoGwfISH5ZOoFr1o4xXf-BKM/edit?usp=sharing)
+
+# March 2022 Virtual Mini Sprint
 
 # October 2021 Open Source Commons Virtual Sprint
 #### [Show and Tell Preview Video](https://drive.google.com/file/d/14N4Fibe1v8zOPxHw2JQLx1njyEOZ8SW7/view)
