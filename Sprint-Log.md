@@ -1,5 +1,9 @@
 # Activity log for past sprints
 
+### 2022
+*[May](#may-2022-open-source-commons-virtual-sprint)
+*[March]
+
 ### 2021
 * [October](#october-2021-open-source-commons-virtual-sprint)
 * [June](#june-2021-open-source-commons-virtual-sprint)
@@ -9,6 +13,9 @@
 * [October](#october-2020-virtual-mini-sprint)
 * [September](#septmeber-2020-open-source-commons-virtual-sprint)
 * [July](#july-2020-virtual-mini-sprint)
+
+# May 2022 Open Source Commons Virtual Sprint
+#### [Marketing Subgroup Working Group Notes] (https://docs.google.com/document/d/1by9snEICHOsyL9E1c_6WoGwfISH5ZOoFr1o4xXf-BKM/edit?usp=sharing)
 
 # October 2021 Open Source Commons Virtual Sprint
 #### [Show and Tell Preview Video](https://drive.google.com/file/d/14N4Fibe1v8zOPxHw2JQLx1njyEOZ8SW7/view)
