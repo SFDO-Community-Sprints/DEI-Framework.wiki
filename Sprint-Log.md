@@ -34,6 +34,23 @@ Next steps: Continue adding results and finalize report slide deck
 We clarified what is needed, created flowcharts, worked on the first task
 
 Document tasks in Github and start configuring in Salesforce!
+
+Mentoring App Subgroup Working Notes:
+(https://docs.google.com/document/d/1Hc0H3LwzlVnlTFROfjUEN5ziPeu1o4j1FYAg8A-BvcQ/edit)
+
+May 5th:
+* Generated ideas for the future of the mentoring app
+* Created Mentee Auto-response template
+* Updated Mentee Intake Form
+* Added all tasks to Trello
+* Rachel and Cherysh are our B.A's and Admins for this project moving forward!
+
+Next Steps:
+* Set up meeting to review notes from this Sprint
+* Add developer tasks to Trello
+* Move Trello board to Github
+* Start Salesforce administration tasks
+
  
 
 # March 2022 Virtual Mini Sprint
