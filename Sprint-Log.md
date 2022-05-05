@@ -15,7 +15,16 @@
 * [July](#july-2020-virtual-mini-sprint)
 
 # May 2022 Open Source Commons Virtual Sprint
-#### [Marketing Subgroup Working Group Notes] (https://docs.google.com/document/d/1by9snEICHOsyL9E1c_6WoGwfISH5ZOoFr1o4xXf-BKM/edit?usp=sharing)
+
+## May 4-5
+We collaborated in deep discussions for the following subgroups:
+### Marketing
+Marketing Subgroup Working Group Notes: (https://docs.google.com/document/d/1by9snEICHOsyL9E1c_6WoGwfISH5ZOoFr1o4xXf-BKM/edit?usp=sharing)
+
+Worked on Canva branding for DEI marketing templates. Started brainstorming infographic content. Created content for "next steps" for after sprint, such as sharing out links to our Twitter, LinkedIn, Slack, etc. Called for more volunteers for our Superpower Video campaign!
+### Surveys
+### Mentoring App
+ 
 
 # March 2022 Virtual Mini Sprint
 
