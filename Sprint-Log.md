@@ -1,3 +1,5 @@
+
+***
 # Activity log for past sprints
 
 ### 2022
@@ -22,8 +24,16 @@ We collaborated in deep discussions for the following subgroups:
 Marketing Subgroup Working Group Notes: (https://docs.google.com/document/d/1by9snEICHOsyL9E1c_6WoGwfISH5ZOoFr1o4xXf-BKM/edit?usp=sharing)
 
 Worked on Canva branding for DEI marketing templates. Started brainstorming infographic content. Created content for "next steps" for after sprint, such as sharing out links to our Twitter, LinkedIn, Slack, etc. Called for more volunteers for our Superpower Video campaign!
+
 ### Surveys
+Results report slide deck text/graphics for background and 1 survey question
+
+Next steps: Continue adding results and finalize report slide deck
+
 ### Mentoring App
+We clarified what is needed, created flowcharts, worked on the first task
+
+Document tasks in Github and start configuring in Salesforce!
  
 
 # March 2022 Virtual Mini Sprint
