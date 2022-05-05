@@ -42,14 +42,14 @@ May 5th:
 * Generated ideas for the future of the mentoring app
 * Created Mentee Auto-response template
 * Updated Mentee Intake Form
-* Added all tasks to Trello
+* Added mentor app tasks to Trello
 * Rachel and Cherysh are our B.A's and Admins for this project moving forward!
 
 Next Steps:
 * Set up meeting to review notes from this Sprint
-* Add developer tasks to Trello
 * Move Trello board to Github
-* Start Salesforce administration tasks
+* Add developer tasks to Trello
+* Assign Salesforce administration tasks
 
  
 
