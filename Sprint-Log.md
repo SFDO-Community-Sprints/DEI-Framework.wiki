@@ -1,8 +1,8 @@
 # Activity log for past sprints
 
 ### 2022
-*[May](#may-2022-open-source-commons-virtual-sprint)
-*[March]
+* [May](#may-2022-open-source-commons-virtual-sprint)
+* [March]
 
 ### 2021
 * [October](#october-2021-open-source-commons-virtual-sprint)
