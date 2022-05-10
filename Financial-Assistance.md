@@ -5,6 +5,7 @@ In need of financial assistance with internet expenses to aid in attending sprin
 The Affordable Connectivity Program (ACP) provides eligible households $30 per month off their internet bills. To deliver maximum cost savings to families, the Biden-Harris Administration has secured commitments from 20 leading internet providers to offer ACP-eligible households a high-speed internet plan for **no more than $30 per month**. Eligible families who pair their ACP benefit with one of these plans can receive high-speed internet at no cost.
 
 To qualify, you must meet one of the three qualifications listed below: 
+
 **1. Your income is at or below 200% of the Federal Poverty Guidelines** (see chart below)
 
 ![Detail of Federal Guidelines Income Limits](https://www.whitehouse.gov/wp-content/uploads/2022/05/Affordable-Connectivity-Program.jpg)
