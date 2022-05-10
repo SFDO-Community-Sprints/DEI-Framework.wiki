@@ -5,24 +5,29 @@ In need of financial assistance with internet expenses to aid in attending sprin
 The Affordable Connectivity Program (ACP) provides eligible households $30 per month off their internet bills. To deliver maximum cost savings to families, the Biden-Harris Administration has secured commitments from 20 leading internet providers to offer ACP-eligible households a high-speed internet plan for **no more than $30 per month**. Eligible families who pair their ACP benefit with one of these plans can receive high-speed internet at no cost.
 
 To qualify, you must meet one of the three qualifications listed below: 
-1. Your income is at or below 200% of the Federal Poverty Guidelines (see chart below)
+**1. Your income is at or below 200% of the Federal Poverty Guidelines** (see chart below)
 
 ![Detail of Federal Guidelines Income Limits](https://www.whitehouse.gov/wp-content/uploads/2022/05/Affordable-Connectivity-Program.jpg)
 
-2. You or someone in your household participates in one of these other programs:
-* Has an income that is at or below 200% of the federal poverty guidelines; or
-* Participates in certain assistance programs, such as SNAP, Medicaid, Federal Public Housing Assistance, SSI, WIC, or Lifeline;
-* Is approved to receive benefits under the free and reduced-price school lunch program or the school breakfast program, including through the USDA Community Eligibility Provision in the 2019-2020, 2020-2021, or 2021-2022 school year;
-* Received a Federal Pell Grant during the current award year; or
-* Participates in Tribal specific programs, such as Bureau of Indian Affairs General Assistance, Tribal TANF, or Food Distribution Program on Indian Reservations; or 
+**2. You or someone in your household participates in one of these other programs**:
+* Supplemental Nutrition Assistance Program (SNAP), formerly known as Food Stamps
+* Medicaid
+* Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)
+* Supplemental Security Income (SSI)
+* Federal Public Housing Assistance (FPHA)
+* Veterans Pension and Survivors Benefit
+* Free and Reduced-Price School Lunch Program or School Breakfast Program, including at U.S. Department of Agriculture (USDA) Community Eligibility Provision schools
+* Federal Pell Grant (received in the current award year)
+* Lifeline
+* Certain Tribal assistance programs, including Bureau of Indian Affairs General Assistance, Head Start (only households meeting the income qualifying standard), Tribal Temporary Assistance for Needy Families (Tribal TANF), and Food Distribution Program on Indian Reservations
 
-3. Meets the eligibility criteria for a participating provider's existing low-income program.
+**3. You meet the eligibility criteria for a participating provider's existing low-income program**.
  
 
 ## Step 1: Sign Up for the Affordable Connectivity Program: 
 * On the website (https://www.whitehouse.gov/getinternet/?utm_source=getinternet.gov),  where you can fill out the form to qualify either through an existing government assistance program that you or someone in your household currently particpate in, or by providing your household income.
 * Download and fill out either the [English Application](https://acpbenefit.org/wp-content/uploads/ACP-Application-Form-English.pdf) ([English Application Instructions](https://acpbenefit.org/wp-content/uploads/lifeline/images/ACP-Household-Worksheet-English.pdf)) or the [Spanish Application](https://acpbenefit.org/wp-content/uploads/ACP-Application-Form-Spanish.pdf) ([Spanish Application Instructions](https://acpbenefit.org/wp-content/uploads/lifeline/images/ACP-Household-Worksheet-Spanish.pdf)).
-* You can sign up through your existing internet service provider if it participates in the program. Participating companies may ask you to apply through their company’s own application process.
+* Sign up through your existing internet service provider if it participates in the program. Participating companies may ask you to apply through their company’s own application process.
 
 ## Step 2: Contact a participating internet service provider to choose an internet plan. 
 * Once your application is approved, contact a participating internet service provider (there are 20) to choose a plan and apply your benefit to that plan (Comcast, AT&T and Verizon (FIOS) all particpate in this program, among several others). You can also search for a list of providers near you using this link: https://acpbenefit.org/companies-near-me/ to find a company near you to apply your benefits - though only 20 providers have committed to $30 or less for services. 
