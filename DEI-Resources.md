@@ -1,7 +1,9 @@
 # Diversity, Equity and Inclusion (DEI)
-Diversity, Equity and Inclusion (DEI) work can be confusing if one doesn’t understand general concepts and context. To help you along in your journey, we collated the below resources for you:
+Diversity, Equity and Inclusion (DEI) work can be confusing if one doesn’t understand general concepts and context. To help you along in your journey, we collated the below resources for you: 
 
 ![Equality, Equity, and Inclusion](https://www.equasense.co.uk/wp-content/uploads/2019/11/equalityequityinclusion-2.png)
+
+Do you want to know, how the DEI Community Team is understanding our topic. See the [DEI Glossary](https://github.com/SFDO-Community-Sprints/DEI-Framework/wiki/DEI-V2MOM#glossary---this-is-what-we-mean-when-we-say) and share your thoughts, and ideas with us for further improvements.
 
 ## DEI Resources for Trailblazers on Trailhead
 
